@@ -1,0 +1,9 @@
+{
+  "backend": "legacy",
+  "bundled_assets": [],
+  "declared_assets": [],
+  "scenes": [
+    {"scene": 1, "declared_assets": []}
+  ],
+  "note": "Declare external sources and licenses in the plan's art_assets fields."
+}

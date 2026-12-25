@@ -1,0 +1,17 @@
+Reel Generation Skill — Ayush Maurya revision
+
+Revision maintainer and modifications: Ayush Maurya
+Version: 3.5 Lite personal adaptation
+
+The original package and its included components retain their existing terms.
+See THIRD_PARTY_NOTICE.txt for the original Kyu Gatha attribution and terms.
+The bundled fonts have separate terms in scripts/fonts/OFL.txt.
+
+Ayush Maurya is credited for modifications in this revision. Original assets,
+code and documentation remain attributed to their respective creators.
+The original package terms permit personal adaptation and restrict resale and
+claiming original authorship. Obtain permission from the relevant rights
+holders before any redistribution beyond the original terms.
+
+No guarantee of views, revenue or creative results is made.
+
